@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/MovieContext-deploy/static/css/main.ab138ab0.css",
+    "main.js": "/MovieContext-deploy/static/js/main.1219916b.js",
+    "static/js/453.fbf4a734.chunk.js": "/MovieContext-deploy/static/js/453.fbf4a734.chunk.js",
+    "index.html": "/MovieContext-deploy/index.html",
+    "main.ab138ab0.css.map": "/MovieContext-deploy/static/css/main.ab138ab0.css.map",
+    "main.1219916b.js.map": "/MovieContext-deploy/static/js/main.1219916b.js.map",
+    "453.fbf4a734.chunk.js.map": "/MovieContext-deploy/static/js/453.fbf4a734.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ab138ab0.css",
+    "static/js/main.1219916b.js"
+  ]
+}
